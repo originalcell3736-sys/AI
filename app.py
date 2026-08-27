@@ -27,7 +27,7 @@ def generate_ai_response(prompt: str):
     try:
         client = get_next_groq_client()
         completion = client.chat.completions.create(
-            model="gemma2-9b-it",
+            model="llama3-8b-8192",
             messages=[{"role": "user", "content": prompt}],
             temperature=0.7,
             max_tokens=1024
